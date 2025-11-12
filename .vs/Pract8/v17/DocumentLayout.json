@@ -1,0 +1,305 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\zend\\Documents\\Visual Studio 2022\\proekts\\pr10\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D80625FC-C886-4AD1-9F47-8657124BC445}|Pract8\\Pract8.csproj|c:\\users\\zend\\documents\\visual studio 2022\\proekts\\pr10\\pract8\\styles\\ui\\button.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D80625FC-C886-4AD1-9F47-8657124BC445}|Pract8\\Pract8.csproj|solutionrelative:pract8\\styles\\ui\\button.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D80625FC-C886-4AD1-9F47-8657124BC445}|Pract8\\Pract8.csproj|c:\\users\\zend\\documents\\visual studio 2022\\proekts\\pr10\\pract8\\styles\\theme\\darktheme.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D80625FC-C886-4AD1-9F47-8657124BC445}|Pract8\\Pract8.csproj|solutionrelative:pract8\\styles\\theme\\darktheme.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D80625FC-C886-4AD1-9F47-8657124BC445}|Pract8\\Pract8.csproj|c:\\users\\zend\\documents\\visual studio 2022\\proekts\\pr10\\pract8\\styles\\theme\\lighttheme.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D80625FC-C886-4AD1-9F47-8657124BC445}|Pract8\\Pract8.csproj|solutionrelative:pract8\\styles\\theme\\lighttheme.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D80625FC-C886-4AD1-9F47-8657124BC445}|Pract8\\Pract8.csproj|c:\\users\\zend\\documents\\visual studio 2022\\proekts\\pr10\\pract8\\pages\\editpatientpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D80625FC-C886-4AD1-9F47-8657124BC445}|Pract8\\Pract8.csproj|solutionrelative:pract8\\pages\\editpatientpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D80625FC-C886-4AD1-9F47-8657124BC445}|Pract8\\Pract8.csproj|c:\\users\\zend\\documents\\visual studio 2022\\proekts\\pr10\\pract8\\pages\\createpatientpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D80625FC-C886-4AD1-9F47-8657124BC445}|Pract8\\Pract8.csproj|solutionrelative:pract8\\pages\\createpatientpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D80625FC-C886-4AD1-9F47-8657124BC445}|Pract8\\Pract8.csproj|c:\\users\\zend\\documents\\visual studio 2022\\proekts\\pr10\\pract8\\models\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D80625FC-C886-4AD1-9F47-8657124BC445}|Pract8\\Pract8.csproj|solutionrelative:pract8\\models\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D80625FC-C886-4AD1-9F47-8657124BC445}|Pract8\\Pract8.csproj|c:\\users\\zend\\documents\\visual studio 2022\\proekts\\pr10\\pract8\\pages\\createpatientpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D80625FC-C886-4AD1-9F47-8657124BC445}|Pract8\\Pract8.csproj|solutionrelative:pract8\\pages\\createpatientpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D80625FC-C886-4AD1-9F47-8657124BC445}|Pract8\\Pract8.csproj|c:\\users\\zend\\documents\\visual studio 2022\\proekts\\pr10\\pract8\\pages\\editpatientpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D80625FC-C886-4AD1-9F47-8657124BC445}|Pract8\\Pract8.csproj|solutionrelative:pract8\\pages\\editpatientpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D80625FC-C886-4AD1-9F47-8657124BC445}|Pract8\\Pract8.csproj|c:\\users\\zend\\documents\\visual studio 2022\\proekts\\pr10\\pract8\\pages\\regpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D80625FC-C886-4AD1-9F47-8657124BC445}|Pract8\\Pract8.csproj|solutionrelative:pract8\\pages\\regpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D80625FC-C886-4AD1-9F47-8657124BC445}|Pract8\\Pract8.csproj|c:\\users\\zend\\documents\\visual studio 2022\\proekts\\pr10\\pract8\\pages\\regpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D80625FC-C886-4AD1-9F47-8657124BC445}|Pract8\\Pract8.csproj|solutionrelative:pract8\\pages\\regpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D80625FC-C886-4AD1-9F47-8657124BC445}|Pract8\\Pract8.csproj|c:\\users\\zend\\documents\\visual studio 2022\\proekts\\pr10\\pract8\\rules\\requiredfieldrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D80625FC-C886-4AD1-9F47-8657124BC445}|Pract8\\Pract8.csproj|solutionrelative:pract8\\rules\\requiredfieldrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D80625FC-C886-4AD1-9F47-8657124BC445}|Pract8\\Pract8.csproj|c:\\users\\zend\\documents\\visual studio 2022\\proekts\\pr10\\pract8\\rules\\datevalidationrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D80625FC-C886-4AD1-9F47-8657124BC445}|Pract8\\Pract8.csproj|solutionrelative:pract8\\rules\\datevalidationrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D80625FC-C886-4AD1-9F47-8657124BC445}|Pract8\\Pract8.csproj|c:\\users\\zend\\documents\\visual studio 2022\\proekts\\pr10\\pract8\\rules\\phonevalidationrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D80625FC-C886-4AD1-9F47-8657124BC445}|Pract8\\Pract8.csproj|solutionrelative:pract8\\rules\\phonevalidationrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D80625FC-C886-4AD1-9F47-8657124BC445}|Pract8\\Pract8.csproj|c:\\users\\zend\\documents\\visual studio 2022\\proekts\\pr10\\pract8\\pages\\appointmentpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D80625FC-C886-4AD1-9F47-8657124BC445}|Pract8\\Pract8.csproj|solutionrelative:pract8\\pages\\appointmentpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D80625FC-C886-4AD1-9F47-8657124BC445}|Pract8\\Pract8.csproj|c:\\users\\zend\\documents\\visual studio 2022\\proekts\\pr10\\pract8\\pages\\patientpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D80625FC-C886-4AD1-9F47-8657124BC445}|Pract8\\Pract8.csproj|solutionrelative:pract8\\pages\\patientpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D80625FC-C886-4AD1-9F47-8657124BC445}|Pract8\\Pract8.csproj|c:\\users\\zend\\documents\\visual studio 2022\\proekts\\pr10\\pract8\\pages\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D80625FC-C886-4AD1-9F47-8657124BC445}|Pract8\\Pract8.csproj|solutionrelative:pract8\\pages\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D80625FC-C886-4AD1-9F47-8657124BC445}|Pract8\\Pract8.csproj|c:\\users\\zend\\documents\\visual studio 2022\\proekts\\pr10\\pract8\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D80625FC-C886-4AD1-9F47-8657124BC445}|Pract8\\Pract8.csproj|solutionrelative:pract8\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CreatePatientPage.xaml",
+              "DocumentMoniker": "C:\\Users\\zend\\Documents\\Visual Studio 2022\\proekts\\pr10\\Pract8\\Pages\\CreatePatientPage.xaml",
+              "RelativeDocumentMoniker": "Pract8\\Pages\\CreatePatientPage.xaml",
+              "ToolTip": "C:\\Users\\zend\\Documents\\Visual Studio 2022\\proekts\\pr10\\Pract8\\Pages\\CreatePatientPage.xaml",
+              "RelativeToolTip": "Pract8\\Pages\\CreatePatientPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-01T18:04:51.933Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AppointmentPage.xaml",
+              "DocumentMoniker": "C:\\Users\\zend\\Documents\\Visual Studio 2022\\proekts\\pr10\\Pract8\\Pages\\AppointmentPage.xaml",
+              "RelativeDocumentMoniker": "Pract8\\Pages\\AppointmentPage.xaml",
+              "ToolTip": "C:\\Users\\zend\\Documents\\Visual Studio 2022\\proekts\\pr10\\Pract8\\Pages\\AppointmentPage.xaml",
+              "RelativeToolTip": "Pract8\\Pages\\AppointmentPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-01T18:04:11.145Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RegPage.xaml",
+              "DocumentMoniker": "C:\\Users\\zend\\Documents\\Visual Studio 2022\\proekts\\pr10\\Pract8\\Pages\\RegPage.xaml",
+              "RelativeDocumentMoniker": "Pract8\\Pages\\RegPage.xaml",
+              "ToolTip": "C:\\Users\\zend\\Documents\\Visual Studio 2022\\proekts\\pr10\\Pract8\\Pages\\RegPage.xaml",
+              "RelativeToolTip": "Pract8\\Pages\\RegPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-01T18:03:04.69Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Button.xaml",
+              "DocumentMoniker": "C:\\Users\\zend\\Documents\\Visual Studio 2022\\proekts\\pr10\\Pract8\\Styles\\UI\\Button.xaml",
+              "RelativeDocumentMoniker": "Pract8\\Styles\\UI\\Button.xaml",
+              "ToolTip": "C:\\Users\\zend\\Documents\\Visual Studio 2022\\proekts\\pr10\\Pract8\\Styles\\UI\\Button.xaml",
+              "RelativeToolTip": "Pract8\\Styles\\UI\\Button.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-28T14:06:52.263Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DateValidationRule.cs",
+              "DocumentMoniker": "C:\\Users\\zend\\Documents\\Visual Studio 2022\\proekts\\pr10\\Pract8\\Rules\\DateValidationRule.cs",
+              "RelativeDocumentMoniker": "Pract8\\Rules\\DateValidationRule.cs",
+              "ToolTip": "C:\\Users\\zend\\Documents\\Visual Studio 2022\\proekts\\pr10\\Pract8\\Rules\\DateValidationRule.cs",
+              "RelativeToolTip": "Pract8\\Rules\\DateValidationRule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T14:59:55.135Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RegPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\zend\\Documents\\Visual Studio 2022\\proekts\\pr10\\Pract8\\Pages\\RegPage.xaml.cs",
+              "RelativeDocumentMoniker": "Pract8\\Pages\\RegPage.xaml.cs",
+              "ToolTip": "C:\\Users\\zend\\Documents\\Visual Studio 2022\\proekts\\pr10\\Pract8\\Pages\\RegPage.xaml.cs",
+              "RelativeToolTip": "Pract8\\Pages\\RegPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T15:06:11.834Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PatientPage.xaml",
+              "DocumentMoniker": "C:\\Users\\zend\\Documents\\Visual Studio 2022\\proekts\\pr10\\Pract8\\Pages\\PatientPage.xaml",
+              "RelativeDocumentMoniker": "Pract8\\Pages\\PatientPage.xaml",
+              "ToolTip": "C:\\Users\\zend\\Documents\\Visual Studio 2022\\proekts\\pr10\\Pract8\\Pages\\PatientPage.xaml",
+              "RelativeToolTip": "Pract8\\Pages\\PatientPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-01T18:02:31.501Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DarkTheme.xaml",
+              "DocumentMoniker": "C:\\Users\\zend\\Documents\\Visual Studio 2022\\proekts\\pr10\\Pract8\\Styles\\Theme\\DarkTheme.xaml",
+              "RelativeDocumentMoniker": "Pract8\\Styles\\Theme\\DarkTheme.xaml",
+              "ToolTip": "C:\\Users\\zend\\Documents\\Visual Studio 2022\\proekts\\pr10\\Pract8\\Styles\\Theme\\DarkTheme.xaml",
+              "RelativeToolTip": "Pract8\\Styles\\Theme\\DarkTheme.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-28T14:11:55.381Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EditPatientPage.xaml",
+              "DocumentMoniker": "C:\\Users\\zend\\Documents\\Visual Studio 2022\\proekts\\pr10\\Pract8\\Pages\\EditPatientPage.xaml",
+              "RelativeDocumentMoniker": "Pract8\\Pages\\EditPatientPage.xaml",
+              "ToolTip": "C:\\Users\\zend\\Documents\\Visual Studio 2022\\proekts\\pr10\\Pract8\\Pages\\EditPatientPage.xaml",
+              "RelativeToolTip": "Pract8\\Pages\\EditPatientPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-01T18:05:09.865Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Patient.cs",
+              "DocumentMoniker": "C:\\Users\\zend\\Documents\\Visual Studio 2022\\proekts\\pr10\\Pract8\\Models\\Patient.cs",
+              "RelativeDocumentMoniker": "Pract8\\Models\\Patient.cs",
+              "ToolTip": "C:\\Users\\zend\\Documents\\Visual Studio 2022\\proekts\\pr10\\Pract8\\Models\\Patient.cs",
+              "RelativeToolTip": "Pract8\\Models\\Patient.cs",
+              "ViewState": "AgIAAOcAAAAAAAAAAAAmwAIBAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T14:51:23.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\zend\\Documents\\Visual Studio 2022\\proekts\\pr10\\Pract8\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "Pract8\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\zend\\Documents\\Visual Studio 2022\\proekts\\pr10\\Pract8\\MainWindow.xaml",
+              "RelativeToolTip": "Pract8\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-28T14:42:55.124Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EditPatientPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\zend\\Documents\\Visual Studio 2022\\proekts\\pr10\\Pract8\\Pages\\EditPatientPage.xaml.cs",
+              "RelativeDocumentMoniker": "Pract8\\Pages\\EditPatientPage.xaml.cs",
+              "ToolTip": "C:\\Users\\zend\\Documents\\Visual Studio 2022\\proekts\\pr10\\Pract8\\Pages\\EditPatientPage.xaml.cs",
+              "RelativeToolTip": "Pract8\\Pages\\EditPatientPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T15:07:19.463Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LightTheme.xaml",
+              "DocumentMoniker": "C:\\Users\\zend\\Documents\\Visual Studio 2022\\proekts\\pr10\\Pract8\\Styles\\Theme\\LightTheme.xaml",
+              "RelativeDocumentMoniker": "Pract8\\Styles\\Theme\\LightTheme.xaml",
+              "ToolTip": "C:\\Users\\zend\\Documents\\Visual Studio 2022\\proekts\\pr10\\Pract8\\Styles\\Theme\\LightTheme.xaml",
+              "RelativeToolTip": "Pract8\\Styles\\Theme\\LightTheme.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-28T14:19:30.801Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RequiredFieldRule.cs",
+              "DocumentMoniker": "C:\\Users\\zend\\Documents\\Visual Studio 2022\\proekts\\pr10\\Pract8\\Rules\\RequiredFieldRule.cs",
+              "RelativeDocumentMoniker": "Pract8\\Rules\\RequiredFieldRule.cs",
+              "ToolTip": "C:\\Users\\zend\\Documents\\Visual Studio 2022\\proekts\\pr10\\Pract8\\Rules\\RequiredFieldRule.cs",
+              "RelativeToolTip": "Pract8\\Rules\\RequiredFieldRule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T14:59:04.725Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PhoneValidationRule.cs",
+              "DocumentMoniker": "C:\\Users\\zend\\Documents\\Visual Studio 2022\\proekts\\pr10\\Pract8\\Rules\\PhoneValidationRule.cs",
+              "RelativeDocumentMoniker": "Pract8\\Rules\\PhoneValidationRule.cs",
+              "ToolTip": "C:\\Users\\zend\\Documents\\Visual Studio 2022\\proekts\\pr10\\Pract8\\Rules\\PhoneValidationRule.cs",
+              "RelativeToolTip": "Pract8\\Rules\\PhoneValidationRule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T14:59:24.641Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CreatePatientPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\zend\\Documents\\Visual Studio 2022\\proekts\\pr10\\Pract8\\Pages\\CreatePatientPage.xaml.cs",
+              "RelativeDocumentMoniker": "Pract8\\Pages\\CreatePatientPage.xaml.cs",
+              "ToolTip": "C:\\Users\\zend\\Documents\\Visual Studio 2022\\proekts\\pr10\\Pract8\\Pages\\CreatePatientPage.xaml.cs",
+              "RelativeToolTip": "Pract8\\Pages\\CreatePatientPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T15:07:21.898Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "LoginPage.xaml",
+              "DocumentMoniker": "C:\\Users\\zend\\Documents\\Visual Studio 2022\\proekts\\pr10\\Pract8\\Pages\\LoginPage.xaml",
+              "RelativeDocumentMoniker": "Pract8\\Pages\\LoginPage.xaml",
+              "ToolTip": "C:\\Users\\zend\\Documents\\Visual Studio 2022\\proekts\\pr10\\Pract8\\Pages\\LoginPage.xaml",
+              "RelativeToolTip": "Pract8\\Pages\\LoginPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-01T18:05:34.505Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
